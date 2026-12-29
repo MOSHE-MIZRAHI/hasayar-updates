@@ -1,8 +1,8 @@
 {
- "versionCode": 3,
- "versionName": "1.2",
- "apk": "HaSayar_v1.2.apk",
- "size": 176187,
- "sha256": "06d1d435d7bc11db171bc2014c8c4e338e201e9f796c989b7c37d0d89ef50687",
- "notes": "תיקון: ההרשאה המלאה כבר לא נופלת אחרי ההפעלה, ואם היא נופלת הסייר מרים אותה לבד."
+ "versionCode": 4,
+ "versionName": "1.3",
+ "apk": "HaSayar_v1.3.apk",
+ "size": 180283,
+ "sha256": "3e16ada1b7cc29b9df25ea67eb25f59dae89191e1f152b9c227a2b564af353c8",
+ "notes": "תיקון: ההרשאה המלאה עולה דרך ה-Wi-Fi ונשארת גם אחרי שמנתקים את הכבל."
 }
