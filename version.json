@@ -1,8 +1,8 @@
 {
- "versionCode": 4,
- "versionName": "1.3",
- "apk": "HaSayar_v1.3.apk",
+ "versionCode": 5,
+ "versionName": "1.4",
+ "apk": "HaSayar_v1.4.apk",
  "size": 180283,
- "sha256": "3e16ada1b7cc29b9df25ea67eb25f59dae89191e1f152b9c227a2b564af353c8",
- "notes": "תיקון: ההרשאה המלאה עולה דרך ה-Wi-Fi ונשארת גם אחרי שמנתקים את הכבל."
+ "sha256": "87e19bfe7d55347043148da50d2da3efa0ab0d929949e7b97b51b79018da02b2",
+ "notes": "תיקון: האפליקציה לא נתקעת יותר כשמוחקים עשרות אלפי קבצים בבת אחת. חלון המחיקה מראה כמה נמחקו מתוך כמה."
 }
