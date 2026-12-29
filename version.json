@@ -1,8 +1,8 @@
 {
- "versionCode": 1,
- "versionName": "1.0",
- "apk": "HaSayar_v1.0.apk",
- "size": 155637,
- "sha256": "25a119c8d1d7765153a362417f16dbce2096371660edf9955ca67207f9b7b277",
- "notes": "גרסה ראשונה"
+ "versionCode": 2,
+ "versionName": "1.1",
+ "apk": "HaSayar_v1.1.apk",
+ "size": 176187,
+ "sha256": "6a1a9b3738f13ca9a0aa1c494367782e9fc6af81e9a54a29ac156f6c9e2d6803",
+ "notes": "צבעי בטיחות: ירוק מותר, כתום לבדוק, אדום אסור, עם הסבר לכל פריט. וכרטיס חדש: בטוח למחיקה."
 }
